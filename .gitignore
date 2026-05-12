@@ -1,0 +1,7 @@
+target/
+.classpath
+.project
+.factorypath
+.settings/
+.DS_Store
+Thumbs.db
